@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="assets/engineering-flow.svg" alt="Engineering in Motion: animated signal path from Input to Validate to Test to Deliver" width="820" />
+  <img src="assets/signal-architecture-v2.svg" alt="Engineering Systems animated header" width="820" />
 </p>
 
 **Software engineer · Backend systems · Full-stack development · QA automation**
