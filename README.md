@@ -2,9 +2,9 @@
   <img src="assets/signal-architecture-v2.svg" alt="Engineering Systems animated header" width="820" />
 </p>
 
-**Software engineer · Backend systems · Full-stack development · QA automation**
+**Software engineer · Full-stack & backend development · Quality engineering · Reliability**
 
-I build and verify business software, with an emphasis on predictable behavior, clear failure modes, and evidence that a system works. My projects cover API development, test automation, workflow reliability, and performance analysis.
+I design, build, test, and troubleshoot business software, with an emphasis on secure implementation, predictable behavior, and verifiable results. My work spans application workflows, APIs, automated testing, and infrastructure. As an independent SaaS founder, I also take responsibility for product engineering, security review, QA, and operational readiness.
 
 I use AI-assisted development tools, but I treat generated code as work to inspect, test, and explain—not as verification in itself.
 
