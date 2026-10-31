@@ -1,28 +1,33 @@
-# Hi, I'm Gabby 👋
+<p align="left">
+  <img src="assets/engineering-flow.svg" alt="Engineering in Motion: animated signal path from Input to Validate to Test to Deliver" width="820" />
+</p>
 
-**Founder & Software Engineer**
+**Software engineer · Backend systems · Full-stack development · QA automation**
 
-I'm building a B2B SaaS product focused on solving real business problems.
+I build and verify business software, with an emphasis on predictable behavior, clear failure modes, and evidence that a system works. My projects cover API development, test automation, workflow reliability, and performance analysis.
 
-My current focus is product development, software quality, security, and reliability. I'm taking a deliberate approach to building, testing, and refining the product before introducing it to its first clients.
+I use AI-assisted development tools, but I treat generated code as work to inspect, test, and explain—not as verification in itself.
 
-Currently building in stealth mode.
+**Currently:** Open to remote contract opportunities in software engineering and QA automation. Independently developing a proprietary B2B SaaS platform; its implementation remains private.
 
----
+## Selected work
 
-## Technical Interests
+| Project | Engineering focus |
+| --- | --- |
+| [Ticket Desk QA](https://github.com/gabbyb-cloud/ticket-desk-qa-portfolio) | Playwright API/browser regression tests; authentication, CSRF, ownership, isolation, and CI evidence. |
+| [DocuLens](https://github.com/gabbyb-cloud/doculens) | React/TypeScript invoice-text extraction, shared Zod validation, editable results, and JSON export. The default parser is rule-based; live AI extraction is unverified. |
+| [Order Fulfillment — Temporal](https://github.com/gabbyb-cloud/order-fulfillment-temporal) | Backend workflow orchestration, retries, compensation, and recovery scenarios. |
+| [Distributed Systems Performance Lab](https://github.com/gabbyb-cloud/distributed-systems-performance-lab) | Experiments in concurrency, caching, connection pooling, and latency. |
+| [Linux Operations Lab](https://github.com/gabbyb-cloud/linux-operations-lab) | Linux troubleshooting, permissions, networking, and shell automation. |
 
-- Software engineering and backend systems
-- Product quality, testing, and reliability
-- Security-minded engineering
-- Building dependable software for real-world use
+## How I work
 
-Some of my work is private, so this profile only includes projects I'm comfortable sharing publicly.
+**Define the contract → exercise the failure paths → validate the result → retain reproducible evidence.**
 
----
+I care about reliable software delivery, practical security boundaries, and documentation that separates what was tested from what remains unverified. Some engineering projects are AI-assisted; project documentation identifies relevant verification limits.
 
-<div align="center">
+## Contact
 
-**Building thoughtfully. Testing thoroughly. Improving continuously.**
+[Email](mailto:gabbybcloud@proton.me) · [GitHub](https://github.com/gabbyb-cloud)
 
-</div>
+<sub>Selected commercial work is private. Portfolio demos are not represented as production deployments.</sub>
