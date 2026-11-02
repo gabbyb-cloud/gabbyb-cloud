@@ -2,32 +2,22 @@
   <img src="assets/signal-architecture-v2.svg" alt="Engineering Systems animated header" width="820" />
 </p>
 
-**Software engineer · Full-stack & backend development · Quality engineering · Reliability**
+**Software QA & Automation Engineer | Python · TypeScript · Playwright**
 
-I design, build, test, and troubleshoot business software, with an emphasis on secure implementation, predictable behavior, and verifiable results. My work spans application workflows, APIs, automated testing, and infrastructure. As an independent SaaS founder, I also take responsibility for product engineering, security review, QA, and operational readiness.
+I build and test software with a focus on reliable workflows, API validation, and automated testing. I enjoy working across development and QA, from implementing features to writing regression tests that uncover defects.
 
-I use AI-assisted development tools, but I treat generated code as work to inspect, test, and explain—not as verification in itself.
+## Selected Work
 
-**Currently:** Open to remote contract opportunities in software engineering and QA automation. Independently developing a proprietary B2B SaaS platform; its implementation remains private.
+- **[Engineering Portfolio](https://github.com/gabbyb-cloud/gabbyb-portfolio-2027)** — A collection of software development and QA projects demonstrating practical engineering, testing, and documentation.
+- **[DocuLens](https://github.com/gabbyb-cloud/doculens)** — Invoice extraction and editing application built with React, TypeScript, Express, and Zod, with validated JSON export.
+- **[Ticket Desk QA](https://github.com/gabbyb-cloud/ticket-desk-qa-portfolio)** — Automated API and browser testing with Playwright, covering authentication, authorization, validation, and workflows, with CI through GitHub Actions.
 
-## Selected work
+## Technical Skills
 
-| Project | Engineering focus |
-| --- | --- |
-| [Ticket Desk QA](https://github.com/gabbyb-cloud/ticket-desk-qa-portfolio) | Playwright API/browser regression tests; authentication, CSRF, ownership, isolation, and CI evidence. |
-| [DocuLens](https://github.com/gabbyb-cloud/doculens) | React/TypeScript invoice-text extraction, shared Zod validation, editable results, and JSON export. The default parser is rule-based; live AI extraction is unverified. |
-| [Order Fulfillment — Temporal](https://github.com/gabbyb-cloud/order-fulfillment-temporal) | Backend workflow orchestration, retries, compensation, and recovery scenarios. |
-| [Distributed Systems Performance Lab](https://github.com/gabbyb-cloud/distributed-systems-performance-lab) | Experiments in concurrency, caching, connection pooling, and latency. |
-| [Linux Operations Lab](https://github.com/gabbyb-cloud/linux-operations-lab) | Linux troubleshooting, permissions, networking, and shell automation. |
+- **Languages:** Python, TypeScript, SQL
+- **Testing:** Playwright, API testing, regression testing, defect investigation, pytest, Vitest
+- **Development & Tools:** REST APIs, PostgreSQL, Git, GitHub Actions, CI/CD
 
-## How I work
+## Open to Opportunities
 
-**Define the contract → exercise the failure paths → validate the result → retain reproducible evidence.**
-
-I care about reliable software delivery, practical security boundaries, and documentation that separates what was tested from what remains unverified. Some engineering projects are AI-assisted; project documentation identifies relevant verification limits.
-
-## Contact
-
-[Email](mailto:gabbybcloud@proton.me) · [GitHub](https://github.com/gabbyb-cloud)
-
-<sub>Selected commercial work is private. Portfolio demos are not represented as production deployments.</sub>
+Software QA, test automation, and junior software engineering roles.
