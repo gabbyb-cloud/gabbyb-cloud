@@ -36,6 +36,13 @@ Four externally merged contributions, reviewed by maintainers (status checked De
 **Quality:** Playwright, Vitest, pytest, API and regression testing.
 **Systems:** PostgreSQL, Redis, Temporal, Docker, Linux, GitHub Actions, Kubernetes and monitoring tools (local lab experience).
 
+## Education & Professional Development
+
+Completed Linux Foundation / OpenSSF courses
+
+- [Developing Secure Software (LFD121)](https://training.linuxfoundation.org/training/developing-secure-software-lfd121/)
+- [Secure AI/ML-Driven Software Development (LFEL1012)](https://training.linuxfoundation.org/express-learning/secure-ai-ml-driven-software-development-lfel1012/)
+
 AI assistance supported development and verification. See the linked projects and [engineering reference](ENGINEERING_REFERENCE.md) for documented results, scope, licenses and disclosures.
 
 © 2026 gabbyb-cloud. Original profile materials — all rights reserved, subject to applicable law, GitHub Terms and existing licenses. Linked repositories retain their licenses; no additional license granted.
